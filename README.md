@@ -68,6 +68,8 @@ npm install
 
 Create a `.env` file and copy from `.env.example`
 
+> Note: Create a `.env` file using `.env.example` before running the project.
+
 ```
 PORT=9090
 MONGO_URI=your_mongodb_connection_string
