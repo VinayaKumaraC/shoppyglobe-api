@@ -1,0 +1,27 @@
+/**
+ * Product Model
+ * Stores product details
+ */
+
+const mongoose = require("mongoose");
+
+const productSchema = mongoose.Schema(
+  {
+    name: {
+      type: String,
+      required: true
+    },
+    price: {
+      type: Number,
+      required: true
+    },
+    description: String,
+    stock: {
+      type: Number,
+      required: true
+    }
+  },
+  { timestamps: true }
+);
+
+module.exports = mongoose.model("Product", productSchema);
